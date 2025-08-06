@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up - FitnessGoal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: brightness(0.6);
+    }
+
+    .signup-box {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00ffae;
+      width: 320px;
+    }
+
+    .signup-box h2 {
+      text-align: center;
+      color: #00ffae;
+      margin-bottom: 30px;
+      text-shadow: 0 0 8px #00ffae;
+    }
+
+    .signup-box input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 6px;
+      background: #1e1e1e;
+      color: white;
+      font-size: 16px;
+    }
+
+    .signup-box input::placeholder {
+      color: #888;
+    }
+
+    .signup-box button {
+      width: 100%;
+      padding: 12px;
+      background: #00ffae;
+      color: black;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .signup-box button:hover {
+      background: #00ffaa;
+    }
+
+    .signup-box p {
+      color: #ccc;
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .signup-box a {
+      color: #00ffae;
+      text-decoration: none;
+    }
+
+    .signup-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-box">
+    <h2>Sign Up</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button type="submit">Create Account</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+</body>
+</html>
